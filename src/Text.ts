@@ -9,8 +9,3 @@ export const URL_TITLE_SUFFIX = " and Imprint";
 export const TEXT_SUFFIX = '. ';
 
 export const TEXT_PREFIX_COOKIES = 'This site makes use of cookies for essential features. ';
-
-export const TEXT_STATS = 'Opt-Out of Stats';
-export const TEXT_STATS_OFF_PREFIX = 'Undo ';
-export const TEXT_STATS_SUFFIX = '. ';
-export const TEXT_OPTOUT_RELOAD_NOW = "Your opt-out has been saved. To complete it, please reload the page. \n\nClick 'OK' to reload the page now. \nClick 'Cancel' to keep browsing and apply the preference when next reloading the page. ";

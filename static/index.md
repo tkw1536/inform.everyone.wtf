@@ -49,12 +49,7 @@ You can also consider me as the Data Protection Officer for my websites.
 Except where explicitly mentioned otherwise, I am running my pages for personal, non-commercial reasons only. 
 In particular, I don't make any money from running them. 
 
-I process two kinds of data relating to you:
-
-1. I will process data about you that is required for my website(s) to function
-2. I will process anonymized data about you for statistical purposes about my websites. 
-
-You can read more details about both categories below. 
+I process data about you that is required for my website(s) to function. 
 
 #### Required Data For my Website(s) to Function
 
@@ -72,8 +67,7 @@ Your browser might transmit additional information, including but not limited to
 - The name and version of your browser
 
 Except where absolutely required, my server does not directly process this information. 
-In some cases, as outlined in the next section, my server might store an anonymized version for statistical purposes. 
-Otherwise, all information is destroyed as soon as it is no longer needed. 
+All information is destroyed as soon as it is no longer needed. 
 
 I do not have any control over the extra information your browser submits. 
 If you do not wish to transmit this extra information please configure your browser appropriately. 
@@ -82,50 +76,8 @@ None of the categories in this section allow me to identify you without addition
 By the time you could provide me with additional information that would allow me to identify you, any non-anonymized data about you would already be deleted. 
 Therefore as per `GDPR Article 11, Paragraph 2`, Articles 15 - 20 of GDPR do not apply to data collected in this category. 
 
-Furthermore, when you decide to opt-out of statistical data collection (see section below) I store the information that you opted out inside your browser using a system called Local Storage. I need to process this information so that I know you have opted out of collecting data. 
-
 In addition to this data I might process additional data on a site-specific basis. 
 Site-specific terms can be found at the bottom of this page. 
-
-#### Anonymized data for statistical purposes
-
-For statistical purposes, I may collect the following data:
-
-- Exact URL(s) of websites you requested;
-- an anonymized version of your IP address;
-- Which website(s) you visited immediately preceding my website(s);
-- How long you stayed on my website;
-- The `User-Agent` your Browser announces, this typically includes the Name and Version of your Browser, the Operation System and Version as well as the Device you are using;
-- The resolution of your screen;
-- The language(s) your browser asks websites to provide;
-
-The basis for this processing is `GDPR Art. 6 1(f)` which says:
-
-> 1\. Processing shall be lawful only if and to the extent that at least one of the following applies: 
->
-> \[...\]
->
-> (f) processing is necessary for the purposes of the legitimate interests pursued by the controller [...], except where such interests are overridden by the interests or fundamental rights and freedoms of the data subject [...].
-
-I am collecting this data to gain insight into how my website(s) are used, so that I can optimize them accordingly. 
-All categories are collected independently, and no creation of unique user profiles takes place. 
-No cookie(s) are set for collecting this data. 
-I do not believe I am violating your fundamental rights or freedoms.  
-
-I am using a software called [Ackee](https://github.com/electerious/Ackee) to collect this data. 
-If you wish to learn the details of how this collection works, you can inspect the source code of the software by clicking the link above. 
-
-Furthermore, if you wish to opt-out of the statistical data collection, you can click the `Opt-out of Stats` link on every page.
-I store the fact that you have opted out using a system called [Local Storage](https://en.wikipedia.org/wiki/Web_storage). 
-When I detect that your browser does not support Local Storage (meaning you would not have the option to opt-out), I turn off statistics collection and you will not see an `Opt-out` link. 
-Once you reload the page after clicking this link, you will no longer be included for the statistics for this page. 
-However, this has two caveats:
-
-- The Opt-out is Website and Client (aka Browser) specific. This means that if you switch to a different website, you will have to `Opt Out` again. 
-- Clearing your site data might reset the Opt Out preference. 
-
-I am using Local Storage, as opposed to (cross-domain) cookies, because Browsers frequently block cross-domain cookies as they believe those are used only for tracking users. 
-Advanced users that wish to opt-out globally may do so by preventing the `https://track.everyone.wtf/tracker.js` script from loading using a content blocker such as [uBlock](https://github.com/gorhill/uBlock). 
 
 ### Cookie Policy
 
@@ -159,8 +111,7 @@ You, as the website user, are nonetheless awarded the following rights under GDP
 You have the right to request confirmation as to whether personal data concerning you is being processed; where this is the case, you have a right of access to this personal data and to the information specified in Article 15 of the GDPR.
 
 <i>
-As described above, I process anonymous data for statistical purposes. 
-With the exception of site-specific terms below, I am not able to reconstruct which data comes from which data subject.
+With the exception of site-specific terms below, I do not store personal data that would allow me to reconstruct which data comes from which data subject.
 Hence I can not provide you with a copy of that data. 
 </i>
 
@@ -188,7 +139,6 @@ Additionally, the site-specific terms below might apply.
 If data is collected on the basis of Art. 6(1)(f) of the GDPR (data processing on the grounds of legitimate interests), you have the right to object to the processing at any time for reasons arising from your particular situation. If you make such an objection, we will no longer process your personal data unless we can demonstrate compelling legitimate grounds for the processing which override your interests, rights, and freedoms or for the establishment, exercise, or defense of legal claims.
 
 <i>
-You can opt-out of the statistics collection at any time by clicking the `Opt-Out of Stats` link. See the section above for more details. 
 Additional ways to exercise your objection might be described in the site-specific terms.
 </i>
 

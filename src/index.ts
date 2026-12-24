@@ -1,4 +1,3 @@
-import { STATS_ID_ATTR } from "./Config";
 import { ILegalOptions, isIURLSettableOption } from "./ILegalOptions";
 import { Legal } from "./Legal";
 import { debug_fatal, debug_info, debug_warn } from "./util/debug";
@@ -30,12 +29,6 @@ if (element && typeof (src = element.getAttribute('src')) === 'string') {
     if (missingAttribute(element, 'defer') && missingAttribute(element, 'async')) {
         debug_info("options.element", element);
         options.element = element;
-    }
-
-    // When a site id was set (via a data attribute) we set the site id attribute here. 
-    const statsSiteId = element.getAttribute(STATS_ID_ATTR);
-    if (statsSiteId) {
-        options.siteID = statsSiteId;
     }
 
     // Create the new Legal object from the provided options.

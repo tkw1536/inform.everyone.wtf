@@ -1,11 +1,10 @@
 import { ILegalOptions } from "./ILegalOptions";
 import { BORDER_SIZE, DARK_THEME, LARGE_SPACE, LIGHT_THEME, SMALL_SPACE } from "./ITheme";
-import { debug_info, debug_warn } from "./util/debug";
-import { appendChild, createElement, createTextNode, insertAfter, missingAttribute, setAttribute } from "./util/dom";
+import { debug_info } from "./util/debug";
+import { appendChild, createElement, createTextNode, insertAfter, setAttribute } from "./util/dom";
 import { shallowClone } from "./util/misc";
-import { StatsTracker } from "./StatsTracker";
 import { TEXT_PREFIX, TEXT_PREFIX_COOKIES, TEXT_SUFFIX, URL_TITLE_COOKIES, URL_TITLE_PREFIX, URL_TITLE_SUFFIX } from "./Text";
-import { ACKEE_SERVER, URL_POLICY } from "./Config";
+import { URL_POLICY } from "./Config";
 
 export function Legal(options: ILegalOptions) {
     debug_info("Legal.constructor", options);
@@ -23,20 +22,11 @@ export function Legal(options: ILegalOptions) {
         theme.b = 'transparent';
     }
 
-    // If the user can not opt-out disable statistics to be safe. 
-    // That way you can't say the user could not opt out. 
-    if (!localStorage && options.siteID) {
-        debug_warn('Local Storage is not supported by this Browser. ');
-        debug_warn('Assuming that the user has opted out statistics to be safe. ');
-        delete options.siteID;
-    }
-
     debug_info("Legal.constructor init_elements");
 
     const parentElement = createElement('div');
     const element = createElement(options.element ? 'span' : 'small');
     const link = createElement('a');
-    const optOutElement = createElement('span');
 
     debug_info("Legal.constructor init_element_tree");
 
@@ -52,15 +42,9 @@ export function Legal(options: ILegalOptions) {
     ));
     appendChild(element, link);
     appendChild(element, createTextNode(TEXT_SUFFIX));
-    appendChild(element, optOutElement);
     
     // finally append it to the parent
     appendChild(parentElement, element);
-    
-    // create a new tracker
-    if (ACKEE_SERVER !== undefined) {
-        StatsTracker(optOutElement, options.siteID, options.element ? undefined : theme.l);
-    }
 
     if (!options.element) {
         debug_info("Legal.constructor style_elements");

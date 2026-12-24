@@ -9,7 +9,6 @@ export interface ILegalOptions {
 
     /** content options */
     cookies?: boolean; // show the text that we're using cookies
-    siteID?: string; // initialize stats code with this site-id
 }
 
 const urlOptions = ['cookies', 'dark', 'float'] as const;
