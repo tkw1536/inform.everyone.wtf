@@ -3,7 +3,7 @@ layout: default
 title: "Legal: Terms of Service, Imprint & Privacy Policy"
 ---
 
-<script defer src="/legal.min.js?float" data-site-id="{{ site.site_id }}"></script>
+<script defer src="/legal.min.js?float"></script>
 
 # Legal: Terms Of Service, Imprint & Privacy Policy
 
