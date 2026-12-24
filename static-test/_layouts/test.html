@@ -15,13 +15,13 @@ layout: default
 
 <p>
     <code>
-        &ltscript {% if page.defer %}async{% endif %} {% if page.siteid %}data-site-id="{{ site.site_id }}"{% endif %} src="{% if page.live %}https://inform.everyone.wtf{%endif%}/legal.min.js{{ page.flags }}"&gt;&lt;/script&gt;
+        &ltscript {% if page.defer %}async{% endif %} src="{% if page.live %}https://inform.everyone.wtf{%endif%}/legal.min.js{{ page.flags }}"&gt;&lt;/script&gt;
     </code>
 </p>
 
 
 <p>
-    <script {% if page.defer %}async{% endif %} {% if page.siteid %}data-site-id="{{ site.site_id }}"{% endif %} src="{% if page.live %}https://inform.everyone.wtf{%endif%}/legal.min.js{{ page.flags }}"></script>
+    <script {% if page.defer %}async{% endif %} src="{% if page.live %}https://inform.everyone.wtf{%endif%}/legal.min.js{{ page.flags }}"></script>
 </p>
 
 {{ content }}
